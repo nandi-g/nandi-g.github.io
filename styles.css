@@ -1,0 +1,172 @@
+:root {
+  --bg: #f8faf9;
+  --surface: #ffffff;
+  --text: #18221e;
+  --muted: #52635c;
+  --accent: #1f5c4b;
+  --accent-soft: #e6f0ec;
+  --border: #dce5e0;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.site-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 2.75rem 0 2.25rem;
+}
+
+.eyebrow {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 0.4rem;
+}
+
+h1 {
+  font-size: 2.1rem;
+  line-height: 1.2;
+  margin-bottom: 0.6rem;
+}
+
+.subtitle {
+  font-size: 1.05rem;
+  color: var(--muted);
+  max-width: 68ch;
+  margin-bottom: 1.25rem;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.links a {
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 0.45rem 0.85rem;
+  border-radius: 6px;
+}
+
+.links a:hover {
+  opacity: 0.88;
+}
+
+main section {
+  padding: 2.25rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+main section:last-of-type {
+  border-bottom: none;
+}
+
+h2 {
+  font-size: 1.35rem;
+  margin-bottom: 0.85rem;
+}
+
+.section-note {
+  color: var(--muted);
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1.1rem;
+}
+
+.card h3 {
+  font-size: 1rem;
+  margin-bottom: 0.6rem;
+  color: var(--accent);
+}
+
+.card ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  font-size: 0.92rem;
+}
+
+.card a {
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.card a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.skills-list span {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.88rem;
+}
+
+.timeline-item {
+  margin-bottom: 1.15rem;
+}
+
+.timeline-item h3 {
+  font-size: 1rem;
+}
+
+.meta {
+  font-size: 0.86rem;
+  color: var(--muted);
+  margin-bottom: 0.25rem;
+}
+
+a {
+  color: var(--accent);
+}
+
+.site-footer {
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  padding: 1.5rem 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
