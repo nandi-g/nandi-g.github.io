@@ -204,6 +204,63 @@ a {
   color: var(--accent);
 }
 
+.project-card {
+  background: #ffffff;
+  border: 1px solid #d5e1da;
+  border-radius: 12px;
+  padding: 1.25rem 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.project-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.tag {
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+}
+
+.tag-sage {
+  background: #eef3f0;
+  color: #3e6250;
+  border: 1px solid #5b8a72;
+}
+
+.tag-neutral {
+  background: #f4f5f4;
+  color: #4b5550;
+}
+
+.project-summary {
+  margin: 0;
+  line-height: 1.55;
+}
+
+.project-highlights {
+  margin: 0;
+  padding-left: 1.15rem;
+  line-height: 1.5;
+}
+
+.project-link {
+  margin-top: auto;
+  color: #3e6250;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.project-link:hover {
+  color: #c96a5b;
+  text-decoration: underline;
+}
+
 .site-footer {
   background: var(--surface);
   border-top: 1px solid var(--border);
